@@ -1,0 +1,13 @@
+Dear {!Account.Name},
+
+You have sccessfully used Workflow rules to confirm email alert.
+
+FYI...
+
+Account Number : {!Account.AccountNumber}
+Account Name : {!Account.Name}
+Annual Revenue : {!Account.AnnualRevenue}
+Rating : {!Account.Rating}
+
+Thanks,
+CRM

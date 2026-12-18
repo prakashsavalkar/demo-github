@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuthProvider xmlns="http://soap.sforce.com/2006/04/metadata">
+    <authorizeUrl>https://www.facebook.com/v20.0/dialog/oauth</authorizeUrl>
+    <consumerKey>3757738021219665</consumerKey>
+    <consumerSecret>Placeholder_Value</consumerSecret>
+    <defaultScopes>openid</defaultScopes>
+    <executionUser>prakash.savalkar6751@gmail.com</executionUser>
+    <friendlyName>Facebook Integration</friendlyName>
+    <includeOrgIdInIdentifier>false</includeOrgIdInIdentifier>
+    <isPkceEnabled>true</isPkceEnabled>
+    <providerType>Facebook</providerType>
+    <registrationHandler>AutocreatedRegHandler1716898725570</registrationHandler>
+    <requireMfa>false</requireMfa>
+    <sendAccessTokenInHeader>false</sendAccessTokenInHeader>
+    <sendClientCredentialsInHeader>false</sendClientCredentialsInHeader>
+    <sendSecretInApis>true</sendSecretInApis>
+    <tokenUrl>https://graph.facebook.com/oauth/access_token</tokenUrl>
+</AuthProvider>

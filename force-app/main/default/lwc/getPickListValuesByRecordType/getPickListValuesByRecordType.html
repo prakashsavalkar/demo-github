@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="GetPickListValuesByRecordType Adapter Demo Industry">
+        <div class="slds-var-p-around_medium">
+            <template if:true={industryOptions}>
+            <lightning-combobox
+                name="industry"
+                label="Industry"
+                value={selectedIndustry}          
+                placeholder="Select Industry"
+                options={industryOptions}
+                onchange={handleChange} >
+            </lightning-combobox>
+        </template>
+        </div>
+        <p>Selected Industry is : {selectedIndustry}</p>
+    </lightning-card>
+
+    <lightning-card title="GetPickListValuesByRecordType Adapter Demo Rating">
+        <div class="slds-var-p-around_medium">
+            <template if:true={ratingOptions}>
+            <lightning-combobox
+                name="rating"
+                label="Rating"
+                value={selectedRating}          
+                placeholder="Select Rating"
+                options={ratingOptions}
+                onchange={handleChange} >
+            </lightning-combobox>
+        </template>
+        </div>
+        <p>Selected Rating is : {selectedRating}</p>
+    </lightning-card>
+</template>

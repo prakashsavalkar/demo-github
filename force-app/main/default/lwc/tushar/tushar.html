@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Parent" class="slds-var-p-around_medium">
+        <lightning-input label="Enter Text" onchange={handleParentText} class="slds-var-p-around_medium"></lightning-input>
+        <div class="slds-var-p-around_medium">Message from Child : {msgFromChild}</div>
+    </lightning-card>
+     <c-rudransh msg-to-child = {message} onmycustomevent={handleCustEvent}></c-rudransh>
+
+     <lightning-card title="Wire Demo">
+        <!-- <template for:each={accounts.data} for:item="account"> -->
+            <!-- <div key={account.Id} class="slds-var-p-around_medium"> -->
+            <!-- <p>Name : {account.Name}</p> -->
+            <!-- <p>Annual Revenue : {account.AnnualRevenue}</p> -->
+            <lightning-input label="Name" value={empData.Name} onchange={handleName} class="slds-var-p-around_medium"></lightning-input>
+            <lightning-input label="Annual Revenue" value={empData.AnnualRevenue} onchange={handleAnnualRevenue} class="slds-var-p-around_medium"></lightning-input>
+            <lightning-button label="Update" onclick={handleSubmit} class="slds-var-p-around_medium"></lightning-button>
+            <!-- </div> -->
+        <!-- </template> -->
+        
+        
+     </lightning-card>
+
+     <lightning-card title="Imperative Demo">
+        
+            <lightning-input label="Name" onchange={handleNewName} class="slds-var-p-around_medium"></lightning-input>
+            <lightning-input label="Annual Revenue" onchange={handleNewAnnualRevenue} class="slds-var-p-around_medium"></lightning-input>
+            <!-- <lightning-input label="Phone" type="tel" onchange={handlePhone} pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" class="slds-var-p-around_medium"></lightning-input> -->
+            <lightning-button label="Save" onclick={handleSave} class="slds-var-p-around_medium"></lightning-button>
+        
+     </lightning-card>
+</template>

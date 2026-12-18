@@ -1,0 +1,60 @@
+<template>
+    <lightning-card title="forEach Loop">
+        <div class="slds-m-around_small">
+            <template for:each= {industry} for:item="industry_name">
+                <!-- <div key={ind}>{industry_name}</div> -->
+                <ul key={ind} class="slds-has-dividers_around-space">
+                    <li class="slds-item">{industry_name}</li>
+                </ul>   
+            </template>
+        </div>
+    </lightning-card>
+
+    <lightning-card title="forEach Loop with Array of Objects">
+        <div class="slds-m-around_small">
+            <template for:each= {accountlist} for:item="account">
+                <!-- <div key={accountlist}>{industry_name}</div> -->
+                <ul key={account.id} class="slds-has-dividers_around-space">
+                    <li class="slds-item">Account id : {account.id}<br>
+                        Name : {account.Account}<br>
+                        Rating : {account.Rating}<br>
+                        Phone : {account.Phone}<br>
+                        Amount : {account.Amount}</li>
+                </ul>   
+            </template>
+        </div>
+    </lightning-card>
+
+    <lightning-card title="Iterator Loop">
+        <div class="slds-m-around_small">
+            <template iterator:iterating = {colist}>
+                <ul key={iterating.value.id} class="slds-has-dividers_around-space">
+                    <template if:true={iterating.first}>
+                        <div class="slds-box slds-theme_shade"> Top company CEO's</div>
+                    </template>
+                    <li class="slds-item"> Company id : <strong>{iterating.value.id}</strong>
+                        <br>
+                        Company name : <strong>{iterating.value.company}</strong>
+                        <br> 
+                        CEO : <strong>{iterating.value.ceo}</strong>
+                    </li>
+                    <template if:true={iterating.last}>
+                        <div class="slds-box slds-theme_shade"> Thanks for reading the list..!</div>
+                    </template>
+                </ul>
+                <!-- <div key={iterating.value.id}><strong>{iterating.value.company}</strong> {iterating.value.ceo}</div> -->
+            </template>
+        </div>
+    </lightning-card>
+    <lightning-card title="Praticse foreach with array of objects">
+        <template for:each={accountlist} for:item="account">
+            <div key={account.id}>
+                {account.id}
+                {account.Account}
+                {account.Phone}
+                {account.Rating}
+                {account.Amount}
+            </div>
+        </template>
+    </lightning-card>
+</template>

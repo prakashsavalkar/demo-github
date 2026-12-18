@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Merchandise</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Merchandise</value>
+    </caseValues>
+    <layouts>
+        <layout>Demo Page Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Merchandise Quantity --></label>
+            <section>Merchandise Quantity</section>
+        </sections>
+        <sections>
+            <label><!-- Merchandise Summary --></label>
+            <section>Merchandise Summary</section>
+        </sections>
+        <sections>
+            <label><!-- Product Price --></label>
+            <section>Product Price</section>
+        </sections>
+    </layouts>
+    <layouts>
+        <layout>Merchandise Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Merchandise Price --></label>
+            <section>Merchandise Price</section>
+        </sections>
+        <sections>
+            <label><!-- Merchandise Quantity --></label>
+            <section>Merchandise Quantity</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

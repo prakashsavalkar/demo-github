@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Sample group created</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Sample Group</label>
+    <permissionSets>Assign_Create_Report</permissionSets>
+    <permissionSets>force__CommerceUser</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

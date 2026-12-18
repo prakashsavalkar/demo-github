@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QuotaMeet</fullName>
+    <active>true</active>
+    <description>This validation will fire when Student records are assigned more than limit</description>
+    <errorConditionFormula>flow_validation__c = true</errorConditionFormula>
+    <errorMessage>Already you have 3 student records assigned.</errorMessage>
+</ValidationRule>

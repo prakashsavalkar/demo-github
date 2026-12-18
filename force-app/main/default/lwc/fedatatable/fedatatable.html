@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="FE Datatable">
+        <lightning-input label="Search Account" onkeyup={searchHandler}></lightning-input>
+    </lightning-card>
+
+    <lightning-card title="Datatable">
+        <lightning-datatable
+        columns = {columns}
+        key-field = "Id"
+        data = {accounts}
+        hide-checkbox-column="true"
+        class="slds-var-p-around_medium"
+        ></lightning-datatable>
+    </lightning-card>
+</template>

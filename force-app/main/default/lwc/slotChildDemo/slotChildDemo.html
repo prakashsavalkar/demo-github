@@ -1,0 +1,9 @@
+<template>
+    <p>What is your name?</p>
+    <div><slot name="First"></slot>></div>
+    <p>What is your age?</p>
+    <div><slot name="Second"></slot>></div>
+    <footer class="slds-card__footer slds-hide">
+        <slot name="Footer" onslotchange={handleFooterChange}></slot>>  
+    </footer>
+</template>

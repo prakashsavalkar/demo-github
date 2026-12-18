@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Use of @wire to get Rating Peicklist in Combobox">
+        <div class="slds-var-p-around_medium">
+            <lightning-combobox
+            name="Rating"
+            label="Rating"
+            value={selectedRating}
+            placeholder="Select Rating.."
+            options={ratingOptions}
+            onchange={handleChange}></lightning-combobox>
+        </div>
+        <p>Selected Rating is : {selectedRating}</p>
+    </lightning-card>
+</template>

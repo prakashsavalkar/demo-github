@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Child Component">
+        <h1>Hi from Child Component.</h1>
+        <h1>My Name is {username}</h1>
+        <h1>Record Id is {recordid}</h1>
+        <h4>Below id the demp for table..!</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Type</th>
+                    <th>Industry</th>
+                    <th>Rating</th>
+                    <th>Annual Revenue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={accounts} for:item="account">
+                    <tr key={account.id}>
+                        <td>{account.Name}</td>
+                        <td>{account.Type}</td>
+                        <td>{account.Industry}</td>
+                        <td>{account.Rating}</td>
+                        <td>{account.AnnualRevenue}</td>
+                    </tr>
+                </template>
+
+            </tbody>
+        </table>
+    </lightning-card>
+
+    <lightning-card title="Child Component will pass data to Parent">
+        <div class="slds-m-around_medium">
+            <lightning-input name="textVal" label="Enter Text" onchange={handleChange}></lightning-input>
+        </div>
+    </lightning-card>
+</template>

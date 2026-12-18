@@ -1,0 +1,50 @@
+<template>
+    <lightning-card  variant="Narrow"  title="Calculator" icon-name="standard:account">
+        <template if:true={showSpinner}>
+            <div class="slds-m-vertical_medium">
+                <div>
+                    <lightning-spinner alternative-text="Loading" variant="inverse"></lightning-spinner>
+                </div>
+            </div>
+        </template>
+        <div class="slds-size_2-of-2">
+            <div class="slds-box slds-box_x-small slds-text-align_center slds-m-around_x-small">
+            <lightning-input    label="Enter Input 1" onchange={onInp1CHangeHandler}>  </lightning-input>
+            </div>
+        </div>
+        <div class="slds-size_2-of-2">
+            <div class="slds-box slds-box_x-small slds-text-align_center slds-m-around_x-small">
+            <lightning-input   label="Enter Input 2" onchange={onInp2CHangeHandler}>  </lightning-input>
+            </div>
+        </div>
+        <div class="slds-box slds-box_x-small slds-text-align_left slds-m-around_x-small">
+            <template if:true = {booleanSum}>
+            <p>Addition of two numbers is : {result}</p>
+            </template>
+            <template if:true = {booleanSub}>
+            <p>Subtraction of two numbers is : {result}</p>
+            </template>
+            <template if:true = {booleanMul}>
+            <p>Multiplication of two numbers is : {result}</p>
+            </template>
+            <template if:true = {booleanDiv}>
+            <p>Division of two numbers is : {result}</p>
+            </template>
+
+        </div>
+        <div class="demo-only demo-only--sizing slds-grid slds-wrap slds-theme_default">
+        <div class="slds-size_1-of-4">
+            <lightning-button label="Addition " title="Non-primary action" onclick={handleSumClick} class="slds-m-left_x-small"></lightning-button>
+        </div>
+        <div class="slds-size_1-of-4">
+            <lightning-button label="Subtraction " title="Non-primary action" onclick={handleSubClick} class="slds-m-left_x-small"></lightning-button>
+        </div>
+        <div class="slds-size_1-of-4">
+            <lightning-button label="Multiplication " title="Non-primary action" onclick={handleMulClick} class="slds-m-left_x-small"></lightning-button>
+        </div>
+        <div class="slds-size_1-of-4">
+            <lightning-button label="Division " title="Non-primary action" onclick={handleDivClick} class="slds-m-left_x-small"></lightning-button>
+        </div>
+    </div>
+    </lightning-card>
+</template>

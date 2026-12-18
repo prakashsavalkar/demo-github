@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Discount_Approved</fullName>
+        <description>Discount Approved</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Discount_Request_Responses/Discount_Approved</template>
+    </alerts>
+    <alerts>
+        <fullName>Discount_Rejected</fullName>
+        <description>Discount Rejected</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Discount_Request_Responses/Discount_Rejected</template>
+    </alerts>
+    <alerts>
+        <fullName>Notified_Opp_owner_when_Opportunity_is_Closed_Won</fullName>
+        <description>Notification to Opp owner when Opportunity is Closed Won</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Opp_Closed_Won</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Approval_Status_Pending</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Pending</literalValue>
+        <name>Approval Status Pending</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approval_Status_to_Approved</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Approval Status to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Approval_Status_to_Not_Approved</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Not Approved</literalValue>
+        <name>Approval Status to Not Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Clear_Discount_Percentage</fullName>
+        <field>Discount_Percentage__c</field>
+        <name>Clear Discount Percentage</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Null</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Assign a task to the VP</fullName>
+        <actions>
+            <name>The_Opportunity_amount_is_50000_or_higher</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Opportunity.Amount</field>
+            <operation>greaterOrEqual</operation>
+            <value>50000</value>
+        </criteriaItems>
+        <description>When the Opportunity amount is 50000$ or higher, the workflow rule in Salesforce should automatically assign a task to the VP of Sales to review the Opportunity and discuss the further action plan with the sales specialist.</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <tasks>
+        <fullName>The_Opportunity_amount_is_50000_or_higher</fullName>
+        <assignedTo>testinguserone@pletratech.com</assignedTo>
+        <assignedToType>user</assignedToType>
+        <description>Review the Opportunity and discuss the further action plan with the sales specialist.</description>
+        <dueDateOffset>0</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Not Started</status>
+        <subject>The Opportunity amount is higher than 50000$.</subject>
+    </tasks>
+</Workflow>

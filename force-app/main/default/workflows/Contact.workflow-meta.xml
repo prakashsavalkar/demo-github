@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Client_Birthday_Notification</fullName>
+        <ccEmails>prakash.savalkar6751@gmail.com</ccEmails>
+        <description>This email alert notifies Sales specialists about a client’s birthday.</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Client_Birthday_Notification</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Update_field</fullName>
+        <description>Update the description filed if the lead source is web</description>
+        <field>Description</field>
+        <formula>&quot;This is the test description for field update thru Workflow rule. &quot;</formula>
+        <name>Update field</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Client Birthday Reminder</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Birthdate</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Email</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <description>This alert will notify sales representative about a clients upcoming birthday.</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Client_Birthday_Notification</name>
+                <type>Alert</type>
+            </actions>
+            <offsetFromField>Contact.Birthdate</offsetFromField>
+            <timeLength>0</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>Contact Field update</fullName>
+        <actions>
+            <name>Update_field</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.LeadSource</field>
+            <operation>equals</operation>
+            <value>Web</value>
+        </criteriaItems>
+        <description>Whenever a contact is created update the contact object description field.</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+</Workflow>

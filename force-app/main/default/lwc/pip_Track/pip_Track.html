@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="Using @track">
+        <h4 class="slds-var-p-around_medium"><Strong>Using @track to observe changes to the properties of an object</Strong></h4><br>
+        <div class="slds-var-p-around_medium">
+            <Lightning-input 
+            label="Enter name to change"
+            onchange={nameHandler}>
+            </Lightning-input>
+            <Lightning-input 
+            label="Enter age to change"
+            onchange={ageHandler}>
+            </Lightning-input>
+            <Lightning-input 
+            label="Enter gender to change"
+            onchange={genderHandler}>
+            </Lightning-input>
+        </div>
+        <div class="slds-var-p-around_medium">    
+            <h4><Strong>Person Object</Strong></h4><br>
+            <p> <Strong>Name : </Strong>{person.name}</p>
+            <p> <Strong>Age : </Strong>{person.age}</p>
+            <p> <Strong>Gender : </Strong>{person.gender}</p> 
+        </div>
+    </lightning-card>
+    <lightning-card title="Using @track">
+        <h4 class="slds-var-p-around_medium"><Strong>Using @track to observe changes to the elements of an array</Strong></h4><br>
+        <div class="slds-var-p-around_medium">
+            <Lightning-input 
+            label="Enter name to change"
+            onchange={name1Handler}>
+            </Lightning-input>
+        </div>
+        <div class="slds-var-p-around_medium">    
+            <h4><Strong>Array of Name</Strong></h4><br>
+            <template for:each={names} for:item="name">
+                <p key={name}> <Strong>Name : </Strong>{name}</p>    
+            </template>
+        </div>
+    </lightning-card>
+</template>

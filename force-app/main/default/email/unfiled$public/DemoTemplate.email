@@ -1,0 +1,8 @@
+Hello {!Account.Name},</br>
+</br>
+Your Account has been successfully created in Salesforce. Below are the details for same.</br>
+Account Name : {!Account.Name}</br>
+Annual revenue : {!Account.AnnualRevenue}</br>
+</br>
+Thanks & Regards,</br>
+Prakash Industries.

@@ -1,0 +1,68 @@
+<template>
+    <lightning-card title="Using component on Record page id using @api">
+        <lightning-record-form
+            record-id={recordId}
+            object-api-name={objectApiName}
+            mode="edit"
+            columns="2"
+            layout-type="compact"
+            ></lightning-record-form>
+    </lightning-card>
+
+    <lightning-card title="Creating Record using Record form">
+        <lightning-record-form
+            object-api-name={objectname}
+            fields={fieldset}
+            onsuccess={successHandler}
+            ></lightning-record-form>
+    </lightning-card>
+
+    <lightning-card title="Displaying Record using Record form">
+        <lightning-record-form
+            record-id="0012w00001FiDzfAAF"
+            object-api-name={objectname}
+            fields={fieldset}
+            ></lightning-record-form>
+    </lightning-card>
+
+    <lightning-card title="Displaying Record in Read-Only mode using Record form">
+        <lightning-record-form
+            record-id="0012w00001FiDzfAAF"
+            object-api-name={objectname}
+            fields={fieldset}
+            mode="readonly"
+            ></lightning-record-form>
+    </lightning-card>
+
+    <lightning-card title="Editing Record using Record form">
+        <lightning-record-form
+            record-id="0012w00000LzeJuAAJ"
+            object-api-name={objectname}
+            fields={fieldset}
+            mode="edit"
+            columns="2"
+            ></lightning-record-form>
+    </lightning-card>
+
+    <!-- <lightning-card title="Editing Record with Compact Layout using Record form">
+        <lightning-record-form
+            record-id="0012w00000LzeJuAAJ"
+            object-api-name={objectname}
+            mode="edit"
+            columns="2"
+            layout-type="Compact"
+            ></lightning-record-form>
+    </lightning-card>  -->
+
+    <lightning-card title="Editing Record with Full Layout using Record form">
+        <lightning-record-form
+            record-id="0012w00000LzeJuAAJ"
+            object-api-name={objectname}
+            fields={fieldset}
+            mode="edit"
+            columns="2"
+            layout-type="Full"
+            ></lightning-record-form>
+    </lightning-card>
+
+</template>

@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Search Account Record / One use case of Imperative Method.">
+        <Lightning-input
+        label="Search Account"
+        placeholder="Enter text.."
+        onkeyup={searchHandler}
+        class="slds-var-p-around_large"
+        ></Lightning-input>
+        <lightning-datatable
+        key-field="Id"
+        columns={column}
+        data={accounts}
+        hide-checkbox-column="true"
+        ></lightning-datatable>
+    </lightning-card>
+</template>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>LinkedIn New Follower</label>
+    <protected>false</protected>
+    <values>
+        <field>Endpoint__c</field>
+        <value xsi:type="xsd:string">https://api.linkedin.com/rest/dmaOrganizationalPageEdgeAnalytics?q=trend&amp;analyticsType=FOLLOWER&amp;organizationalPage=urn%3Ali%3AorganizationalPage%3A6456268&amp;</value>
+    </values>
+    <values>
+        <field>Method__c</field>
+        <value xsi:type="xsd:string">GET</value>
+    </values>
+</CustomMetadata>

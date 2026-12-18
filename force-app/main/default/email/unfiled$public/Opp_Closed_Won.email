@@ -1,0 +1,8 @@
+Hi {!Opportunity.OwnerFirstName},
+
+The Opportunity has been Closed Won..!
+
+{!Opportunity.Link}
+
+Thanks & Regards,
+Rudransh InfoTech

@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Demo For backtics"> 
+        <lightning-button label="Lightning Alert" onclick={handleClick}></lightning-button>
+    </lightning-card>
+    <lightning-card title="Combo-Box"> 
+        <lightning-combobox
+            label="Status"
+            onchange={handleChange}
+            value={value}
+            options={options}
+            placeholder="Select progress"
+        ></lightning-combobox>
+    </lightning-card>
+</template>

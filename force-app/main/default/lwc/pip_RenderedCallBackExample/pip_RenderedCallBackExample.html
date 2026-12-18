@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="RenderedCallBack Demo 1">
+        <p>On button click message should be : New Message..! but due to rendercallback "RendercallBacks Message..!" is displayed</p>
+        <div class="slds-var-p-around_medium">
+            {message}
+            <lightning-button label="Change Message"  onclick={buttonClick} class="slds-var-p-around_medium"></lightning-button>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Assigne To --></label>
+    <name>Assigne_To__c</name>
+    <picklistValues>
+        <masterLabel>Black Belt</masterLabel>
+        <translation><!-- Black Belt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>White Belt</masterLabel>
+        <translation><!-- White Belt --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This Quick action will create a case record thru flow</description>
+    <flowDefinition>PIP_Screen_Flow_Create_a_related_Case_on_Account_by_Quick_Actions</flowDefinition>
+    <label>Case thru Flow</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

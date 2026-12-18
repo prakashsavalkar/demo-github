@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Create Account using form" >
+        <div class="slds-var-p-around_medium">
+            <lightning-record-form
+            object-api-name={accountObject}
+            fields={accfields}
+            onsuccess={handleAccountCreated}>
+            ></lightning-record-form>
+        </div>
+    </lightning-card>
+</template>

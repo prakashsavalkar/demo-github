@@ -1,0 +1,12 @@
+<template>
+    <div class="slds-var-p-around-medium">
+        <lightning-datatable
+        key-field="id"
+        data={contactData}
+        columns={columns}
+        show-row-number-column
+        hide-checkbox-column
+        onrowaction={handleRowAction}>
+        </lightning-datatable>
+</div>
+</template>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deployment_changed_BU__c</fullName>
+    <label>Deployment changed BU</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>NewBU : Remapped to new BU</fullName>
+                <default>false</default>
+                <label>NewBU : Remapped to new BU</label>
+            </value>
+            <value>
+                <fullName>NoBU : Unmapped from BU</fullName>
+                <default>false</default>
+                <label>NoBU : Unmapped from BU</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

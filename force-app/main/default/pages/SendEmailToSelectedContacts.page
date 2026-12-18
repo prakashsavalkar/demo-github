@@ -1,0 +1,6 @@
+<apex:page controller="mailToContacts">
+   <apex:form >
+       <apex:inputHidden value="{!recordId}" Id="recordId"/>
+      <apex:commandButton value="Send Email" action="{!executeBatch}" />
+   </apex:form>
+</apex:page>

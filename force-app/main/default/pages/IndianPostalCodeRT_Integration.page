@@ -1,0 +1,19 @@
+<apex:page controller="IndianPostalCodeRT_Integration">
+    <div align="center">
+   <apex:form id="rs">
+        <apex:pageBlock title="Get Postal Details..!">
+            <apex:pageBlockSection title="Enter the Pincode..!"></apex:pageBlockSection>
+            <apex:inputText value="{!Pincode}"/>
+            <p></p>
+            <apex:commandButton value="Submit" action="{!GetPostalDetails}" rerender="rs"/>
+            <p></p>
+            <p></p>
+            <apex:pageBlockSection title="Places for Pincode"></apex:pageBlockSection>
+            <p></p>
+            <apex:dataList value="{!Places}" var="a">
+            {!a}
+            </apex:dataList>>
+        </apex:pageBlock>
+    </apex:form>    
+    </div>
+</apex:page>

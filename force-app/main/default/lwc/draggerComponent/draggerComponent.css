@@ -1,0 +1,8 @@
+.border_styling{
+    border-radius: 15px;
+    background: rgb(197, 213, 145);
+    padding: 15px;
+    width: 250px;
+    height: 85px;
+    border: 2px solid rgb(24, 230, 76);
+}

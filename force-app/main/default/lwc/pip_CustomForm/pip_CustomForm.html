@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Account Form">
+        <lightning-datatable
+        key-field="Id"
+        data={contacts}
+        columns={columns}
+        hide-checkbox-column="true"
+        draft-values={draftVal}
+        onsave={saveHandler}
+        ></lightning-datatable>
+    </lightning-card>
+
+    <lightning-card title="Custom Form">
+        <div class="slds-var-p-around_medium">
+            <lightning-input label="First Name" onchange={handleChange} value={contacts.FirstName}></lightning-input>
+            <lightning-input label="Last Name" onchange={handleChange} value={contacts.LastName}></lightning-input>
+            <lightning-input label="Email" onchange={handleChange} value={contacts.Email}></lightning-input>
+        </div>
+        <div class="slds-var-p-around_medium">
+            <lightning-button label="Update Record" onclick={updateRecord}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,35 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global">
+    <aura:attribute name="messageValue" type="String"/>
+    <aura:attribute name="messageRecieved" type="String"/>
+<lightning:messageChannel
+type="SampleMessageChannel__c"
+aura:id="SampleMessageChannel"
+onMessage="{!c.handleMessage}"
+scope="APPLICATION"/>
+
+<lightning:card title="LMS Aura Component">
+    <div class="slds-p-around_medium">
+        <label>Enter Publish Message</label>
+        <input type="text"
+        id="messageInput"
+        name="messageInput"
+        class="slds-input"
+        value="{!v.messageValue}"
+        onkeyup="{!c.inputHandler}"/>
+    </div>
+
+    <div class="slds-p-around_medium">
+        <lightning:button onclick="{!c.publishMessage}">Publish</lightning:button> 
+    </div>
+
+    <div class="slds-p-around_medium">
+        <h1><strong>Message Recieved : </strong></h1>
+        <lightning:formattedtext value="{!v.messageRecieved}"/>
+    </div>
+</lightning:card>
+</aura:component>	
+
+<!-- To reference a custom instance of the LightningMessageChannel metadata type, use the __c suffix. 
+Note that this is not a custom object, it just uses the same suffix. 
+To access the publish method from your component, assign an aura:id to lightning:messageChannel.
+Whenever somebody passes the message the onMessage handler method will called up or listen to the message-->

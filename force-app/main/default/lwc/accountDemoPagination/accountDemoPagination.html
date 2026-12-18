@@ -1,0 +1,24 @@
+<template>
+    <lightning-card variant="Narrow" title="Account Details Pagination" icon-name="standard:account">
+        <lightning-layout multiple-rows class="slds-p-around_medium">
+            <lightning-layout-item size="12" flexibility="auto" padding="horizontal-small" class="slds-text-align_right">
+                <lightning-button class="slds-m-left_x-small"
+                    variant="brand" 
+                    label="New Account"
+                    onclick={navigateToNewRecord} >
+                </lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>    
+        <div class="slds-var-p-around-medium">
+                <lightning-datatable
+                key-field="id"
+                data={account.fields}
+                columns={columns}
+                show-row-number-column
+                hide-checkbox-column
+                row-number-offset={rowOffset}
+                onrowaction={handleRowAction}>
+                </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

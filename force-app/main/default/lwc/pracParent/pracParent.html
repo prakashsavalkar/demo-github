@@ -1,0 +1,16 @@
+<template>
+    <div class="slds-size_small">
+        <!-- <lightning-card title = "Demo Communication">
+            <Lightning-input label="Parent MSG" type="text" onchange={handleMsg} class="slds-var-p-around_medium"></Lightning-input>
+            <div class="slds-var-p-around_medium"> Message From Child : {childMsg}</div>
+            <c-prac-child msgfromparent = {parentMsg} onchildevent = {handleChildMsg}></c-prac-child>
+        </lightning-card> -->
+        <lightning-combobox label="Select Field" options={options} onchange={handleChange}></lightning-combobox>
+        <template if:true={showNameField}>
+            <lightning-input label="Name" ></lightning-input>
+        </template>
+        <template if:true={showEmailField}>
+            <lightning-input label="Email" ></lightning-input>
+        </template>
+    </div>
+</template>

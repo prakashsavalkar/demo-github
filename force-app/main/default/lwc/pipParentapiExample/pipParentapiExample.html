@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Using @api decorator / Component Communication" >
+            <div class="slds-p-around_medium">
+                <lightning-input label = "Pass this message to Child" onchange={msg1} ></lightning-input>
+                <h4 class="slds-p-around_medium">Message from Child: {messageFromChild}</h4>
+            </div>
+    </lightning-card>
+    <lightning-card title="Create Contact Record">
+        <lightning-record-edit-form object-api-name={objectApiName} onsuccess={handleSuccess}>
+            <div>
+                <lightning-input-field field-name={firstName}> </lightning-input-field>
+                <lightning-input-field field-name={lastname}> </lightning-input-field>
+                <lightning-input-field field-name={email}> </lightning-input-field>
+            </div>
+            <lightning-button type="submit" label="Save" variant="brand"></lightning-button>
+        </lightning-record-edit-form>
+    </lightning-card>
+    <c-pip-childapi-example message = {messageFromParent} onmycuevent = {handleCustomEvenet} record-id = {contactId}></c-pip-childapi-example>
+    <!-- <c-pip-childapi-example record-id = {contactId}></c-pip-childapi-example> -->
+</template>

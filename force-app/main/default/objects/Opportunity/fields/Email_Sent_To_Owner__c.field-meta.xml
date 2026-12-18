@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_Sent_To_Owner__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If email sent to owner upon opportunity is closed won, then this will be true otherwise false.</description>
+    <label>Email Sent To Owner</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

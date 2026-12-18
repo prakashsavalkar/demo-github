@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Kyc</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Kycs</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please enter Designation. --></errorMessage>
+        <name>Designation_validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Phone number should be 10 digit. --></errorMessage>
+        <name>Phone_no_validation</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- SSN should be 9 digit. --></errorMessage>
+        <name>SSN_Validation</name>
+    </validationRules>
+</CustomObjectTranslation>

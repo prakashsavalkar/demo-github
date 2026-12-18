@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>56.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>This will update the Opportunity description field.</description>
+        <name>Update_the_description_field</name>
+        <label>Update the description field</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Description</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Revenue changed more than 10000.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <description>This will calculate if the previous revenue amount and current revenue amount has a difference of 10000. If condition satisfied, then update the description as revenue changed more than 10000.</description>
+        <name>Check_if_Updated_revenue_is_greater_than_10000_of_previous_revenue_value</name>
+        <label>Check if Updated revenue is greater than 10000 of previous revenue value</label>
+        <locationX>182</locationX>
+        <locationY>311</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>If_Yes</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Amount</leftValueReference>
+                <operator>GreaterThanOrEqualTo</operator>
+                <rightValue>
+                    <elementReference>PrevValuePlus10000</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_the_description_field</targetReference>
+            </connector>
+            <label>If Yes</label>
+        </rules>
+    </decisions>
+    <description>Current updated revenue amount &gt; previous revenue amount + 10000 then update Description field comment as &quot;Revenue changed more than 10000&quot;.</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>This will be previous revenue value amount + 10000.</description>
+        <name>Previousrevenuevalue</name>
+        <dataType>Currency</dataType>
+        <expression>{!$Record__Prior.Amount}+10000</expression>
+        <scale>2</scale>
+    </formulas>
+    <formulas>
+        <name>PrevValuePlus10000</name>
+        <dataType>Number</dataType>
+        <expression>{!$Record__Prior.Amount} + 10000</expression>
+        <scale>0</scale>
+    </formulas>
+    <interviewLabel>Flow Trigger Before update on Opportunity {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Flow Trigger Before update on Opportunity</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_if_Updated_revenue_is_greater_than_10000_of_previous_revenue_value</targetReference>
+        </connector>
+        <object>Opportunity</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

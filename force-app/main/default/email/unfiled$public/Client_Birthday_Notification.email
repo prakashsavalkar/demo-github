@@ -1,0 +1,6 @@
+Hello {!Contact.Name},
+
+Wish you a happy and healthy birthday...!
+
+Regards,
+{!User.CompanyName}

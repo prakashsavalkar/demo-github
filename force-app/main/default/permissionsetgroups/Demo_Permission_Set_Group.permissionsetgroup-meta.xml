@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Demo Permission Set Group</label>
+    <mutingPermissionSets>Demo_Permission_Set_Group_Muted</mutingPermissionSets>
+    <permissionSets>ApproverPS1</permissionSets>
+    <permissionSets>ApproverPS2</permissionSets>
+    <permissionSets>ApproverPS3</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

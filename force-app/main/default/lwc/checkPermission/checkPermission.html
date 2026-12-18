@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Check Salesforce User Permissions Demo">
+        <div class="slds-p-around_medium">
+            <template if:true={hasViewAllDataAvailable}>
+                <p>Hurray!!! I have the permissions to View All Data</p>
+            </template>
+            <template if:false={hasViewAllDataAvailable}>
+                <p>Opps!!! I dont have the permissions to View All Data</p>
+            </template>
+        </div>
+    </lightning-card>
+    <lightning-card title="Check Salesforce Custom Permissions Demo">
+        <div class="slds-p-around_medium">
+            <template if:true={hasCustomPermission}>
+                <p>Hurray!!! I have the custom permissions</p>
+            </template>
+            <template if:false={hasCustomPermission}>
+                <p>Opps!!! I dont have the custom permissions </p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

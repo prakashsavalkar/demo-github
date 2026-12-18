@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Demo Lwc 2025" class="slds-var-p-around_large">
+        <p class="slds-p-horizontal_small">
+            This is a simple demo LWC.
+        </p>
+        <lightning-datatable
+            key-field="id"
+            data={oppLineItems}
+            columns={columns}
+            hide-checkbox-column=true
+        >
+        </lightning-datatable>
+    </lightning-card>
+</template>

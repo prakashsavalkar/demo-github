@@ -1,0 +1,6 @@
+Hello {!Case.Contact}<br><br>
+
+We have a case created with case number : {!Case.CaseNumber} and our support team is looking into that.<br><br>
+
+Regards,<br>
+Praj Customer Support

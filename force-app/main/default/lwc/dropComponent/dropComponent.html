@@ -1,0 +1,57 @@
+<template>
+    <lightning-card title="Account" icon-name="standard:account" ondrop={dropElement} ondragover={allowDrop}>
+        <div style="text-align: center;">{message}</div>
+        <lightning-record-form if:true={accountId}
+            record-id={accountId}
+            object-api-name="Account"
+            fields={fields}
+            columns=2>            
+        </lightning-record-form>
+               <lightning-card title="Related Contacts" variant="Narrow">
+                    <p class="slds-p-horizontal_small">{count}</p>
+                    <lightning-layout multiple-rows class="slds-p-around_medium">
+                            <template for:each={contacts} for:item="contact" if:true={contacts}>
+                                <div class="slds-m-top_medium slds-m-bottom_x-small" 
+                                    key={contact.id}>
+                                    <div class="slds-p-around_xx-small lgc-bg">
+                                        <lightning-tile label={contact.name} type="media" class="border_styling">
+                                            <lightning-icon slot="media" icon-name="action:call" size="small"></lightning-icon>
+                                            <p class="slds-truncate"><strong>Name</strong> : {contact.Name}</p>
+                                            <p class="slds-truncate"><strong>Phone</strong> : {contact.Phone}</p>
+                                            <p class="slds-truncate"><strong>Email</strong> : {contact.Email}</p>
+                                        </lightning-tile>
+                                    </div>
+                                </div>
+                            </template>
+                    </lightning-layout>
+                </lightning-card>
+        <lightning-card title="Related Opportunities">
+                <lightning-layout multiple-rows class="slds-p-around_medium">
+                    <template for:each={opportunities} for:item="opportunity" if:true={opportunities}>
+                            <div class="slds-m-top_medium slds-m-bottom_x-small" 
+                                key={opportunity.id}>
+                                <div class="slds-p-around_xx-small lgc-bg">
+                                    <lightning-tile label={opportunity.name} type="media" class="border_styling">
+                                        <lightning-icon slot="media" icon-name="utility:money" size="small"></lightning-icon>
+                                        <p class="slds-truncate">Name : {opportunity.Name}</p>
+                                        <p class="slds-truncate">CloseDate : {opportunity.CloseDate}</p>
+                                        <p class="slds-truncate">StageName : {opportunity.StageName}</p>
+                                        <p class="slds-truncate">Amount : {opportunity.Amount}</p>
+                                    </lightning-tile>
+                                </div>
+                            </div>
+                    </template>
+                </lightning-layout>
+        </lightning-card>
+        <lightning-card title="Related Contacts Table">
+            <div class="slds-var-p-around_medium" style="height: 200px;">
+                <lightning-datatable
+                        key-field="id"
+                        data={contacts}
+                        columns={columns}
+                        show-row-number-column>
+                </lightning-datatable>
+            </div>
+        </lightning-card>
+    </lightning-card>
+</template>

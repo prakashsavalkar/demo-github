@@ -1,0 +1,7 @@
+<template>
+    <lightning-card title="Parent">
+        <lightning-input label="Message to Pass" type="text" name="Message to Pass" value={msgFromParent} onchange={msghandler}></lightning-input>
+        <p>Message from Child :{msgFromChild}</p>
+    </lightning-card>
+    <c-pipchild message={msgFromParent} onmycusteve={handleMessage}></c-pipchild>
+</template>

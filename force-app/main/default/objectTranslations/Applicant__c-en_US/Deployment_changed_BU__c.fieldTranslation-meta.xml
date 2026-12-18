@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Deployment changed BU --></label>
+    <name>Deployment_changed_BU__c</name>
+    <picklistValues>
+        <masterLabel>NewBU : Remapped to new BU</masterLabel>
+        <translation><!-- NewBU : Remapped to new BU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>NoBU : Unmapped from BU</masterLabel>
+        <translation><!-- NoBU : Unmapped from BU --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

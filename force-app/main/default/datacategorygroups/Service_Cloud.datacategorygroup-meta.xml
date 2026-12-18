@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCategoryGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <dataCategory>
+        <dataCategory>
+            <dataCategory>
+                <label>CTI</label>
+                <name>CTI</name>
+            </dataCategory>
+            <dataCategory>
+                <label>E2C</label>
+                <name>E2C</name>
+            </dataCategory>
+            <dataCategory>
+                <label>W2C</label>
+                <name>W2C</name>
+            </dataCategory>
+            <label>Case Management</label>
+            <name>Case_Management</name>
+        </dataCategory>
+        <dataCategory>
+            <label>Knowledge Management</label>
+            <name>Knowledge_Management</name>
+        </dataCategory>
+        <label>All</label>
+        <name>All</name>
+    </dataCategory>
+    <label>Service Cloud</label>
+    <objectUsage>
+        <object>KnowledgeArticleVersion</object>
+    </objectUsage>
+</DataCategoryGroup>

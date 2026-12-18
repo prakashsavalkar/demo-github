@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Slot Demos">
+        <div class="slds-p-around_medium">
+            <c-slot-child-demo>
+            <p class="slds-text-color_success" slot="First">My name is Salesforce </p>
+            <p class="slds-text-color_error" slot="Second">My age is 30 </p>
+            <p slot="Footer">This is Footer</p>
+            </c-slot-child-demo>
+        </div>
+
+        <div class="slds-p-around_medium">
+            <c-slot-child-demo>
+            <p class="slds-text-color_success" slot="First">My name is Salesforce </p>
+            <p class="slds-text-color_error" slot="Second">My age is 30 </p>
+            <!-- <p slot="Footer">This is Footer</p> -->
+            </c-slot-child-demo>
+        </div>
+</lightning-card>
+</template>

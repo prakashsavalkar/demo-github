@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsValueCorrect__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If the stage updated to closed-won only the IsValueCorrect check box is checked.</description>
+    <label>IsValueCorrect</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Product Information">
+        <div>
+            <template if:true={product}>
+                <p><strong>Name:</strong> {product.Name}</p>
+                <p><strong>Price:</strong> ₹{product.Price__c}</p>
+                <p><strong>Stock:</strong> {product.Stock_Quantity__c}</p>
+            </template>
+            <template if:true={error}>
+                <div class="error">{error}</div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

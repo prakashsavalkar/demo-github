@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Spinner Dev">
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading" variant="brand" size="medium">
+            </lightning-spinner>
+        </template>
+    </lightning-card>
+
+    <lightning-card title="Spinner Prod">
+        <div class="spinner">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading" variant="brand" size="medium">
+                </lightning-spinner>
+            </template>
+        </div>
+    </lightning-card>
+</template>

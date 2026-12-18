@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Account Table">
+        <table>
+            <thead>
+                <tr>
+                    <th>Account Name</th>
+                    <th>Type</th>
+                    <th>Industry</th>
+                    <th>Rating</th>
+                    <th>Annual Revenue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={accounts} for:item="account">
+            	<tr key={account.Id}>
+                	<td>account.Name</td>
+                    <td>account.Type</td>
+                    <td>account.Industry</td>
+                    <td>account.Rating</td>
+                    <td>account.AnnualRevenue</td>
+                </tr>
+            </template>
+            </tbody>
+        </table>
+    </lightning-card>
+</template>

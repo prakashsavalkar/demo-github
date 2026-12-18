@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Drag Accounts">
+        <lightning-layout multiple-rows class="slds-p-around_medium">
+            <template for:each={accounts.data} for:item="account" if:true={accounts.data}>
+                <div class="slds-m-top_small slds-m-bottom_x-small" 
+                        key={account.id}
+                        draggable="true"
+                        data-item={account.Id} ondragstart={handleDragStart}>
+                        <div class="slds-p-around_xx-small lgc-bg">
+                            <lightning-tile label={account.name} type="media" class="border_styling">
+                                <lightning-icon slot="media" icon-name="standard:account"></lightning-icon>
+                                <p class="slds-truncate"><strong>Name</strong> : {account.Name}</p>
+                                <p class="slds-truncate"><strong>Rating</strong> : {account.Rating}</p>
+                                <p class="slds-truncate"><strong>Type</strong> : {account.Type}</p>
+                            </lightning-tile>
+                        </div>
+                    </div>
+            </template>
+        </lightning-layout>
+    </lightning-card>
+</template>
+
+<!-- Making an element draggable requires adding the draggable attribute and the ondragstart event handler -->

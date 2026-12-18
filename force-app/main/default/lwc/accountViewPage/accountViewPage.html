@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Account Record Details" icon-name="standard:account">
+        <lightning-accordion active-section-name="A">
+            <lightning-accordion-section name="A" label="Account Details">
+                <lightning-record-form
+                    record-id={recordId}
+                    object-api-name={objectApiName}
+                    fields={fieldset1}
+                    mode="view"
+                    columns="2">
+                </lightning-record-form>
+            </lightning-accordion-section>
+            <lightning-accordion-section name="B" label="All Opportunities Details">
+                <p>This is the content area for section B.</p>
+            </lightning-accordion-section>
+            <lightning-accordion-section name="C" label="All Contact Details">
+                <!-- <lightning-record-form
+                    record-id={recordId}
+                    object-api-name={objectApiName}
+                    fields={fieldset2}
+                    mode="view"
+                    columns="2">
+                </lightning-record-form> -->
+                <c-account-contact-details record-id={recordId}></c-account-contact-details>
+            </lightning-accordion-section>
+            <lightning-accordion-section name="D" label="Attachment">
+                <p>This is the content area for section D.</p>
+            </lightning-accordion-section>
+        </lightning-accordion>
+    </lightning-card>
+</template>

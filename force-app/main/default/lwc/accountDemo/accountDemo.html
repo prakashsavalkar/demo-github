@@ -1,0 +1,49 @@
+<template>
+    <div class="slds-m-around_medium">
+        <p>Hello, {greeting}!</p>
+       <lightning-input label="Name" value={greeting} onchange={changeHandler}></lightning-input>
+       </div>
+    <lightning-card variant="Narrow" title="Account Details" icon-name="standard:account">
+        <lightning-layout multiple-rows class="slds-p-around_medium">
+            <lightning-layout-item size="3" flexibility="auto" padding="horizontal-small" class="slds-text-align_left">
+                <lightning-input
+                    type="search" 
+                    label="Search Account" 
+                    value={searchKey}
+                    onchange={searchhandler} >
+                </lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="9" flexibility="auto" padding="horizontal-small" class="slds-text-align_right">
+                <lightning-button class="slds-m-left_x-small"
+                    variant="brand" 
+                    label="New Account"
+                    onclick={navigateToNewRecord} >
+                </lightning-button>
+            </lightning-layout-item>
+        </lightning-layout>    
+        <div class="slds-var-p-around-medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Industry</th>
+                        <th>Rating</th>
+                        <th>Annual Revenue</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={accounts} for:item="account">
+                        <tr key={account.Id}>
+                            <td>{account.Name}</td>
+                            <td>{account.Type}</td>
+                            <td>{account.Industry}</td>
+                            <td>{account.Rating}</td>
+                            <td>{account.AnnualRevenue}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+</template>

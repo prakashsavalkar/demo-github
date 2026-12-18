@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Related_Contact__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Trigger will check this checkbox if account has related contacts which is after update trigger on Account</description>
+    <label>Related Contact</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

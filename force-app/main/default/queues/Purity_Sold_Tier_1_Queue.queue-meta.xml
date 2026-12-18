@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesIncludeBosses>false</doesIncludeBosses>
+    <doesSendEmailToMembers>true</doesSendEmailToMembers>
+    <name>Purity Sold Tier 1 Queue</name>
+    <queueMembers>
+        <users>
+            <user>courtney.brownmanager@gmail.com</user>
+            <user>integration@00d2w00000ccnudeaz.com</user>
+            <user>prakash.savalkar6751@gmail.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>ApprovalSubmission</sobjectType>
+    </queueSobject>
+</Queue>

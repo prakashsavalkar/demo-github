@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Super_Squad_Case</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Super Squad</label>
+    <queue>Super_Squad</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

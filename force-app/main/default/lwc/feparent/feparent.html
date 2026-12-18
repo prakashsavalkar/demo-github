@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="FE Component Communication" class="slds-var-p-around_medium">
+        <lightning-input 
+        label="Enter Message"
+        type="text"
+        onchange={parentMessage}
+        class="slds-var-p-around_medium"
+        ></lightning-input>
+
+        <lightning-button label="Submit" onclick={handleSubmit} class="slds-var-p-around_medium"></lightning-button>
+
+        <div class="slds-var-p-around_medium">
+            Message from Child : {childMsg}
+        </div>
+
+    </lightning-card>
+    <c-fechild parent-message = {parentMsg} onchildeve={handleCustomEvent} onsubmitbuttondata={handlesubmitdatafromchild}></c-fechild>
+</template>

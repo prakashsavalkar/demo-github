@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purity_Sold_Tier_1_Queue_ApprovalSubmission</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Purity Sold Tier 1 Queue</label>
+    <queue>Purity_Sold_Tier_1_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

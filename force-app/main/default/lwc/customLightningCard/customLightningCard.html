@@ -1,0 +1,31 @@
+<template>
+    <article class="slds-card">
+        <!-- Header -->
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <div class="slds-card__header-link slds-truncate">
+                            <!-- Header will come here -->
+                            <slot name="title"></slot>
+                        </div>
+                    </h2>
+                </div>
+                <div class="slds-no-flex">
+                    <!-- <button class="slds-button slds-button_neutral">New</button> -->
+                    <slot name="actions"></slot>  <!--Mapped attribute name from the main component ie resuable component-->
+                </div>
+            </header>
+        </div>
+        <!-- Body -->
+        <div class="slds-card__body">
+            <!-- Here body will come. -->       
+            <slot></slot>                   <!--if somebody did not pass anything then this unamed slot will be displayed-->
+        </div>
+        <!-- Footer -->
+        <footer class="slds-card__footer slds-hide">
+            <!-- Here footer will come. -->
+            <slot name="footer" onslotchange={handleSlotFooterChange}></slot>     <!--Mapped attribute name from the main component ie resuable component-->
+        </footer>
+    </article>
+</template>

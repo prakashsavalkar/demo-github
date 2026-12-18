@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Dynamic CSS Demo">
+        <div class="slds-var-p-around_medium">
+            <Lightning-input type="text" value={percent} label="Percentage" onchange={changeHandler} class="slds-var-p-around_medium"></Lightning-input>
+            <div style={percentage} class="slds-notify slds-notify_alert slds-theme_alert-texture slds-theme_error" role="alert">
+                This is the Alert!!
+            </div>
+        </div>
+    </lightning-card>
+</template>

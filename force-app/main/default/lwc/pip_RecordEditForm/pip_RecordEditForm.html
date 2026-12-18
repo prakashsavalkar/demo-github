@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="ightning-record-edit-form">
+        <lightning-record-edit-form object-api-name={objectApiName} onsuccess={handleSuccess}>
+            <div>
+                <lightning-input-field field-name={firstName}> </lightning-input-field>
+                <lightning-input-field field-name={lastname}> </lightning-input-field>
+                <lightning-input-field field-name={email}> </lightning-input-field>
+            </div>
+            <lightning-button type="submit" label="Save" variant="brand"></lightning-button>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>

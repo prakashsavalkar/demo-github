@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Calling Child method from Parent">
+        <div class="slds-var-p-around_medium">
+            <lightning-slider label="Volume" 
+            value={val} 
+            onchange={changeHandler}
+            ></lightning-slider>
+            <br>
+            <lightning-button variant="brand" label="Reset Slider of Child" onclick={resetSlider}></lightning-button>
+        </div>
+    </lightning-card>
+    
+</template>

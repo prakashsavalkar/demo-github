@@ -1,0 +1,28 @@
+<template>
+    <lightning-card variant="Narrow"  title="Create Account" icon-name="standard:account">
+        <template if:true={showSpinner}>
+            <div class="slds-m-vertical_medium">
+                <div>
+                    <lightning-spinner alternative-text="Loading" variant="inverse"></lightning-spinner>
+                </div>
+            </div>
+        </template>
+        <div class="slds-box slds-theme_shade">
+            <div class="slds-size_1-of-2">
+                <lightning-input label="Account Name" value={accName} onchange={handleNameChange}></lightning-input>
+            </div>
+        </div>
+        <div class="slds-box slds-theme_shade">
+            <div class="slds-size_1-of-2">
+                <lightning-input label="Phone" value={accPhone} onchange={handlePhoneChange}></lightning-input>
+            </div>
+        </div>
+        <div class="slds-box slds-theme_shade">
+            <div class="slds-size_1-of-2">
+                <lightning-input label="Industry" value={accIndustry} onchange={handleIndustryChange}></lightning-input>
+            </div>
+        </div>
+        <br/>
+        <lightning-button label="Submit" onclick={handleSave} variant="brand"></lightning-button>
+    </lightning-card>
+</template>

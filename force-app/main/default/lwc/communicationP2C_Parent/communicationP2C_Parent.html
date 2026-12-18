@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="Account Details" icon-name="custom:custom14" style="background-color:rgba(245, 245, 250, 0.932)">
+        <div class="slds-var-p-around_medium">
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                <thead>
+                    <tr>
+                        <th>Account Name</th>
+                        <th>Type</th>
+                        <th>Industry</th>
+                        <th>Annual Revenue</th>        
+                        <th>Rating</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={Accounts} for:item="Account">
+                        <tr key={Account.Id}>
+                            <td>{Account.Name}</td>
+                            <td>{Account.Type}</td>
+                            <td>{Account.Industry}</td>
+                            <td>{Account.AnnualRevenue}</td>
+                            <td>{Account.Rating}</td>
+                            <td>
+                                <lightning-button-menu>
+                                    <lightning-menu-item value={Account.Id} label="View" onclick={handleView}></lightning-menu-item>
+                                    <lightning-menu-item value={Account.Id} label="Edit" onclick={handleEdit}></lightning-menu-item>
+                                    <lightning-menu-item value={Account.Id} label="Delete" onclick={handleDelete}></lightning-menu-item>
+                                </lightning-button-menu>
+                            </td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </lightning-card>
+    <lightning-card title="Child Component">
+        <c-communication-p2-c-_-child record-id={recordId}></c-communication-p2-c-_-child>
+    </lightning-card>
+    
+</template>

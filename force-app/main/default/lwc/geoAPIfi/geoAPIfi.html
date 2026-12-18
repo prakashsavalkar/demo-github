@@ -1,0 +1,46 @@
+<template>
+    <lightning-card title = "Address Auto Complete Demo" class="slds-var-p-around_medium">
+        <lightning-input label = "Enter Address Details" type="text" placeholder = "Type here...." onkeyup={keyHandler} class="slds-var-p-around_medium"></lightning-input>
+        <template if:true={apiData}>
+            <div class="slds-dropdown slds-dropdown_left slds-dropdown-trigger_click">
+                        <ul class="slds-dropdown__item" role="menu">
+                            <template for:each={apiData} for:item="api">
+                                <li key={api.Id} role="presentation" class="slds-dropdown__item">
+                                    <a href="#" role="menuitem" tabindex="-1" onclick={handleAddressSelection}>{api}</a>
+                                </li>
+                            </template>
+                        </ul>
+                    </div>
+        </template>
+        <template if:true={errors}>
+            <p>{errors}</p>
+        </template>
+        <lightning-input label = "Street" type="text" value={address.street} class="slds-var-p-around_medium"></lightning-input>
+        <lightning-input label = "City" type="text"  value={address.city} class="slds-var-p-around_medium"></lightning-input>
+        <lightning-input label = "State" type="text" value={address.state} class="slds-var-p-around_medium"></lightning-input>
+        <lightning-input label = "Zip" type="text"  value={address.zip} class="slds-var-p-around_medium"></lightning-input>
+        <lightning-input label = "Country" type="text" value={address.country} class="slds-var-p-around_medium"></lightning-input>
+        <!-- <template if:true = {apiData}>
+            <ul>
+                <template for:each={apiData} for:item="api">
+                    <li key={api} class="slds-var-p-around_medium">{api}</li>
+                </template>
+            </ul>
+        </template> -->
+    </lightning-card>
+
+    <lightning-card title = "Record Picker Demo" class="slds-var-p-around_medium">
+        <lightning-record-picker
+            label="Accounts Custom Lookup"
+            placeholder="Search Accounts..."
+            object-api-name="Account"
+            class="slds-var-p-around_medium"
+            onchange={handleChange}
+            display-info={displayInfo}
+        ></lightning-record-picker>
+    </lightning-card>
+</template>
+
+<!-- <template if:false = {apiData}>
+    <p class="slds-var-p-around_medium">No Data to Show</p>
+</template> -->

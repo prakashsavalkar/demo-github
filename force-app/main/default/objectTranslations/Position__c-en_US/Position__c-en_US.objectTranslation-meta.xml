@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Position</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Positions</value>
+    </caseValues>
+    <layouts>
+        <layout>Position Layout</layout>
+        <sections>
+            <label><!-- Experience &amp; Education --></label>
+            <section>Experience &amp; Education</section>
+        </sections>
+        <sections>
+            <label><!-- Salary --></label>
+            <section>Salary</section>
+        </sections>
+    </layouts>
+    <recordTypes>
+        <description><!-- Use this record type for nontechnical positions only. --></description>
+        <label><!-- Non Technical position --></label>
+        <name>Non_Technical_position</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Use this record type for technical positions only. --></description>
+        <label><!-- Technical Position --></label>
+        <name>Technical_Position</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

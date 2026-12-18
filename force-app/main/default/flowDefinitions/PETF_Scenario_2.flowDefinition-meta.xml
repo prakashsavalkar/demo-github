@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Using Screen Flow to publish the platform events.</description>
+    <masterLabel>PIP - SF - Publish the platform events using the Screen Flow</masterLabel>
+</FlowDefinition>

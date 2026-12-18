@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>coldTohot</fullName>
+    <active>true</active>
+    <description>On account object there is a picklist called account rating and values are hot ,cold and warm user can go from hot to cold and cold to warm but if goes from warm to cold or cold to hot it will have to throw an error how will you achieve this using vali</description>
+    <errorConditionFormula>(ISPICKVAL(PRIORVALUE(Rating),&apos;Cold&apos;)
+&amp;&amp;
+ISPICKVAL(Rating, &apos;Hot&apos;))</errorConditionFormula>
+    <errorMessage>Can&apos;t change rating from cold to Hot.</errorMessage>
+</ValidationRule>

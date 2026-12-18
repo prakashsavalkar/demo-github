@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>On account creation if AR&gt;=10000 then create related Opp to Account, send email to account owner and update the Account description field as &quot;Opportunity is Created..!&quot; else send email to account owner and update the Account description field as &quot;Opportunity is Not Created..!&quot;</description>
+    <masterLabel>PIP - RTF Create Record, Update Record &amp; Send Email</masterLabel>
+</FlowDefinition>

@@ -1,0 +1,62 @@
+<template>
+    <lightning-card  variant="Narrow"  title="Calculator" icon-name="standard:account">  
+        <template if:true={showSpinner}>
+            <div class="slds-m-vertical_medium">
+                <div>
+                    <lightning-spinner alternative-text="Loading" variant="inverse"></lightning-spinner>
+                </div>
+            </div>
+        </template>
+       
+         <div class="slds-box slds-theme_shade">           
+            <div class="demo-only demo-only--sizing slds-grid slds-wrap">
+                <div class="slds-size_1-of-2">
+                    <div class="slds-box slds-box_x-small slds-text-align_center slds-m-around_x-small"> 
+                        <lightning-input    label="Enter Input 1" onchange={onInp1CHangeHandler}>  </lightning-input>
+                     </div>
+                </div>  
+                <div class="slds-size_1-of-2">
+                    <div class="slds-box slds-box_x-small slds-text-align_center slds-m-around_x-small">
+                        <lightning-input   label="Enter Input 2" onchange={onInp2CHangeHandler}>  </lightning-input>
+                    </div> 
+                </div>
+
+                <div class="slds-size_2-of-2">
+                    <div class="slds-box slds-box_x-small slds-text-align_left slds-m-around_x-small">
+              
+                        <template if:true={booleanSum}>
+                              <p> Sum of Two numbers is : {result}</p>
+                            </template>
+                            <template if:true={booleanSubtract}>
+                                <p> Subtraction of Two numbers is : {result}</p>
+                              </template>
+                              <template if:true={booleanMult}>
+                                <p> Multiplication of Two numbers is : {result}</p>
+                              </template>
+                              <template if:true={booleanDiv}>
+                                <p> Division of Two numbers is : {result}</p>
+                              </template>
+                    </div>
+                </div>
+            </div>            
+            
+            <div class="demo-only demo-only--sizing slds-grid slds-wrap">
+                <div class="slds-size_1-of-4">
+                        <lightning-button label="Sum " title="Non-primary action" onclick={handleSumClick} class="slds-m-left_x-small"></lightning-button>
+                </div> 
+                <div  class="slds-size_1-of-4">
+                        <lightning-button label="Subtract " title="Non-primary action" onclick={handleSubClick} class="slds-m-left_x-small"></lightning-button>
+                </div>
+                <div  class="slds-size_1-of-4">
+                        <lightning-button label="Multiply " title="Non-primary action" onclick={handleMulClick} class="slds-m-left_x-small"></lightning-button>                                    
+                </div>
+                <div  class="slds-size_1-of-4"> 
+                        <lightning-button label="Divide " title="Non-primary action" onclick={handleDivClick} class="slds-m-left_x-small"></lightning-button>
+                </div>
+            </div>
+             </div>
+             
+            
+
+        </lightning-card>
+</template>

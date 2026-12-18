@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AutoResponseRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <autoResponseRule>
+        <fullName>High Priority Alert</fullName>
+        <active>true</active>
+        <ruleEntry>
+            <criteriaItems>
+                <field>Case.RecordTypeId</field>
+                <operation>equals</operation>
+                <value>Product Support</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Case.Priority</field>
+                <operation>equals</operation>
+                <value>High</value>
+            </criteriaItems>
+            <notifyCcRecipients>true</notifyCcRecipients>
+            <replyToEmail>tusharsavalkar1990@gmail.com</replyToEmail>
+            <senderEmail>prakash.savalkar6751@gmail.com</senderEmail>
+            <senderName>Praj@ProductSupport</senderName>
+            <template>unfiled$public/Case_Confirmation</template>
+        </ruleEntry>
+    </autoResponseRule>
+</AutoResponseRules>

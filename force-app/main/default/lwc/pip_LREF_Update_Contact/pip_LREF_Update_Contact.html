@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="create a form that enables users to edit the name field on a contact record page.">
+        <lightning-record-edit-form object-api-name={objectApiName} record-id={recordId}>
+            <lightning-input-field field-name={name}> </lightning-input-field>
+            <lightning-input-field field-name={email}> </lightning-input-field>
+            <div class="slds-var-m-top_medium">
+                <lightning-button variant="brand" type="submit" label="Save"></lightning-button>
+            </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>

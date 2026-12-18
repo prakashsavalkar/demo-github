@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BU_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( ISBLANK(Deployment_changed_BU__c), &quot;BU Name/Link&quot;, IF(Deployment_changed_BU__c == &apos;Remapped to new BU&apos;, IMAGE(&apos;/resource/Minus&apos;, &apos;abc&apos;,20,20)&amp;&apos; Deployment has moved BU&apos;, IMAGE(&apos;/resource/Minus&apos;, &apos;abc&apos;,20,20)&amp;&apos; Deployment unmapped from BU&apos;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>BU ID</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

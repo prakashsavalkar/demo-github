@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Child Component">
+        <div class="slds-var-p-around_medium">
+            <Lightning-input
+            label="Child MSG" type="text" onchange={handleMsg}>
+            </Lightning-input>
+        </div>
+        <div class="slds-var-p-around_medium"> Message From Parent : {msgfromparent}</div>
+    </lightning-card>
+</template>

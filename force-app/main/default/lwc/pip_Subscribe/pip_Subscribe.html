@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Subscriber">
+        <div class="slds-m-around_medium">
+            <lightning-button label="Subscribe" onclick={handleSubscribe}></lightning-button>
+        </div>
+        <div class="slds-m-around_medium">
+            <p>Message From Publisher : {messageRecieved}</p>
+        </div>
+        <div class="slds-m-around_medium">
+            <lightning-button label="UnSubscribe" onclick={unsubscribeHandle}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

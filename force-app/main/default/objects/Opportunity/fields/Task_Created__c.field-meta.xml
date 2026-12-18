@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Created__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Its for Scheduled Trigger Flow. When a follow up task is created it will be checked thru flow prior that a task will be created for opp owner</description>
+    <label>Task Created</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

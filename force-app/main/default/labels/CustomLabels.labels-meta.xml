@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Account_Description</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>Account Description</shortDescription>
+        <value>This just the simple description related to salesforce tab Account and object name account. Its the parent for Contacts and Opoortunity object in salesforce.</value>
+    </labels>
+    <labels>
+        <fullName>ID_sysAdmin</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>AccountsId</shortDescription>
+        <value>0012w000022203mAAA</value>
+    </labels>
+    <labels>
+        <fullName>WelcomeMessage</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>WelcomeMessage</shortDescription>
+        <value>Life is like an ice cream, so enjoy it before it melts..!</value>
+    </labels>
+    <labels>
+        <fullName>muUserName</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>muUserName</shortDescription>
+        <value>prakash.savalkar6751@gmail.com, prakash.savalkar@pletratech.com, prakash.savalkar@outlook.com</value>
+    </labels>
+</CustomLabels>

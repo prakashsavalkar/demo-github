@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customObject>true</customObject>
+    <description>1. Userfield (LK) user
+2. Picklist (Approver 3PS, Publisher 5PS) 3 permission set should be assigned 
+3. Group Picklist (Black Belt, White Belt) Public Group (Depending upon picklist values assign that user to that group)</description>
+    <motif>Custom41: Stack of Cash</motif>
+</CustomTab>

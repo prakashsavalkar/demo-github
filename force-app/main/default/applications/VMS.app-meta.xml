@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <logo>company_120</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>VMS</label>
+    <navType>Standard</navType>
+    <tabs>Home</tabs>
+    <tabs>DemoCompanyYTD__c</tabs>
+    <tabs>Employee_Info__c</tabs>
+    <tabs>Student__c</tabs>
+    <tabs>Application__c</tabs>
+    <tabs>Applicant__c</tabs>
+    <tabs>Order1__c</tabs>
+    <tabs>Test__c</tabs>
+    <tabs>PostOffice__c</tabs>
+    <tabs>Customer__c</tabs>
+    <tabs>Transaction__c</tabs>
+    <tabs>Custom_Product__c</tabs>
+    <tabs>Custom_User__c</tabs>
+    <tabs>Policy__c</tabs>
+    <tabs>Policy_Assignment__c</tabs>
+    <tabs>Policy_Version__c</tabs>
+    <tabs>MD_Parent__c</tabs>
+    <tabs>MD_Child__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>VMS_UtilityBar</utilityBar>
+</CustomApplication>

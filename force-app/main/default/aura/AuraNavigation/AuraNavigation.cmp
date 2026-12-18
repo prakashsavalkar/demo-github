@@ -1,0 +1,11 @@
+<aura:component implements="flexipage:availableForAllPageTypes,lightning:isUrlAddressable" access="global">
+    <!-- lightning:isUrlAddressable is used to capture the record id that is coming in the url form from lwc -->
+    <!-- we are going to pass record id from LWC to Aura -->
+    <aura:attribute name="id" type="String"/>
+    <!-- we want a method that will be called on Loading the page that can catch the id we are passing from LWC-->
+    <aura:handler name="init" value="{!this}" action="{!c.onload}"/>
+    <!-- now we have the id so we are writing the html as below  -->
+    <div class="slds-card">
+        <div>Hey I am coming from LWC and my record Id is {!v.id}</div>
+    </div>
+</aura:component>

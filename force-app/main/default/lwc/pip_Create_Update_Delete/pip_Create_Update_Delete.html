@@ -1,0 +1,100 @@
+<template>
+    <lightning-card title="Create, Update, Delete records by calling Apex" class="slds-text-align_center">
+        <template if:true={openModal}>
+            
+            <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-01" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse">
+                <svg class="slds-button__icon slds-button__icon_large" aria-hidden="true"></svg>
+                <span class="slds-assistive-text">Cancel and close</span>
+                </button>
+                <div class="slds-modal__header">
+                    <lightning-button-icon icon-name="utility:close" alternative-text="Close this window" size="large"  
+                        variant="bare-inverse" onclick={closeModal} class="slds-modal__close">  
+                    </lightning-button-icon>
+                    <h1 id="modal-heading-01" class="slds-modal__title slds-hyphenate">Create Account</h1>
+                </div>
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                        <lightning-input label="Name" value={accName} type="text" onchange={enteredName} required="true"></lightning-input>
+                        <lightning-combobox label="Industry" name="Industry" value={selectedIndustry} options={industryOptions} onchange={enteredIndustry} ></lightning-combobox>
+                        <lightning-input label="Phone" value={accPhone} type="tel" onchange={enteredPhone}></lightning-input>
+                        <lightning-input label="Annual Revenue" value={accAnnualRevenue} type="number" onchange={enteredAnnualRevenue}></lightning-input>
+                        
+    
+    
+    
+                </div>
+                <div class="slds-modal__footer">
+                    <lightning-button class="slds-m-top_small" type="submit" label="Save" onclick={handleSave} variant="brand"></lightning-button>
+                    <lightning-button class="slds-m-top_small slds-m-left_small" type="reset" label="Reset" onclick={handleReset} variant="brand"></lightning-button>
+                </div>
+                </div>
+                </section>
+                <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+
+        </template>
+
+        <template if:true={openModal}>
+            
+            <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-02" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse">
+                <svg class="slds-button__icon slds-button__icon_large" aria-hidden="true"></svg>
+                <span class="slds-assistive-text">Cancel and close</span>
+                </button>
+                <div class="slds-modal__header">
+                    <lightning-button-icon icon-name="utility:close" alternative-text="Close this window" size="large"  
+                        variant="bare-inverse" onclick={closeModal} class="slds-modal__close">  
+                    </lightning-button-icon>
+                    <h1 id="modal-heading-02" class="slds-modal__title slds-hyphenate">Update Account</h1>
+                </div>
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-2">
+                        <lightning-input label="Name" value={updateData.Name} type="text" onchange={updatedName} required="true"></lightning-input>
+                        <lightning-combobox label="Industry" name="Industry" value={updateData.Industry} options={industryOptions} onchange={updatedIndustry} ></lightning-combobox>
+                        <lightning-input label="Phone" value={updateData.Phone} type="tel" onchange={updatedPhone}></lightning-input>
+                        <lightning-input label="Annual Revenue" value={updateData.AnnualRevenue} type="number" onchange={updatedAnnualRevenue}></lightning-input>
+                        
+    
+    
+    
+                </div>
+                <div class="slds-modal__footer">
+                    <lightning-button class="slds-m-top_small" type="submit" label="Update" onclick={handleUpdate} variant="brand"></lightning-button>
+                </div>
+                </div>
+                </section>
+                <div class="slds-backdrop slds-backdrop_open" role="presentation"></div>
+
+        </template>
+
+        <lightning-button 
+                label="Create Account"
+                variant="brand" 
+                onclick={createAccountHandler}
+                class="slds-m-left_x-small" 
+                slot="actions">
+        </lightning-button>
+        <div class="slds-box" style="height: 400px;">
+            <lightning-datatable 
+                key-field="Id" 
+                data={wireAccounts.data} 
+                columns={column} 
+                onrowaction={handleRowAction} 
+                hide-checkbox-column="true" 
+                show-row-number-column ="true"
+                row-number-offset={rowOffset}
+                draft-values={draftValues}
+                onsave={updateHandleSave}>
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+    <!-- <lightning-card title="Simple Demo">
+        <p>Get Account names only</p>
+        
+        <template for:each={wireAccounts.data} for:item="account">
+        <p key={account.Id}></p>
+       Account ==>  {account.name}
+        </template> 
+    
+    </lightning-card> -->
+</template>

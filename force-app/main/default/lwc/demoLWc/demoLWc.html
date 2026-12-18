@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Demo Lwc 05022024">
+        <div class="slds-var-p-around_medium">
+            <lightning-input 
+                label="RecordId"
+                name="RecordId"
+                onchange={handleRecordID}
+                type="text"
+                class="slds-var-m-around_medium"
+            ></lightning-input>
+            <p>Contacts : {contactsss}</p>
+            <lightning-button
+                label="Get Contacts"
+                brand="variant"
+                onclick={handleSubmit}
+                class="slds-var-m-around_medium">
+            </lightning-button>
+        </div>
+    </lightning-card>
+
+    <lightning-card title="Demo Lwc 05022024">
+        <div class="slds-var-p-around_medium">
+            <lightning-input label="First Name" name="First Name" onchange={handleFirstName} type="text" class="slds-var-m-around_medium" ></lightning-input>
+            <lightning-input label="Last Name" name="Last Name" onchange={handleLastName} type="text" class="slds-var-m-around_medium" ></lightning-input>
+            <lightning-input label="Company Name" name="Compnay Name" onchange={handleCompName} type="text" class="slds-var-m-around_medium" ></lightning-input>
+            <lightning-input label="Role" name="Role" onchange={handleRole} type="text" class="slds-var-m-around_medium" ></lightning-input>
+        </div>
+    </lightning-card>
+</template>

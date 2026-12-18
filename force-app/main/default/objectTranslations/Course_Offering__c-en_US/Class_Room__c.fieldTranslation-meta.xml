@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Class Room --></label>
+    <name>Class_Room__c</name>
+    <relationshipLabel><!-- Course Offerings --></relationshipLabel>
+</CustomFieldTranslation>

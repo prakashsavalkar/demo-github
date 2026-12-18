@@ -1,0 +1,15 @@
+<template>
+    <template if:true={isSpinner}>
+        <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+    </template>
+    <lightning-card title="One use case of @wire decorator.">
+        <div class="slds-var-p-around_medium">
+            <lightning-datatable
+            key-field="Id"
+            data={contactList}
+            columns={column}
+            hide-checkbox-column="true">
+            </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Version Status --></label>
+    <name>Version_Status__c</name>
+    <picklistValues>
+        <masterLabel>Approved</masterLabel>
+        <translation><!-- Approved --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Draft</masterLabel>
+        <translation><!-- Draft --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending for approval</masterLabel>
+        <translation><!-- Pending for approval --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rejected and need correction</masterLabel>
+        <translation><!-- Rejected and need correction --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

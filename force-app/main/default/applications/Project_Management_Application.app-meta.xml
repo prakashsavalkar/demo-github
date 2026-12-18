@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Using this application a company can manage the life cycle of their Projects; they can create Client &amp; Project records and maintain the relationship between them.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Project Management Application</label>
+    <navType>Standard</navType>
+    <tabs>Client__c</tabs>
+    <tabs>Project__c</tabs>
+    <tabs>Task_Assigned__c</tabs>
+    <tabs>Requirement__c</tabs>
+    <tabs>Employee__c</tabs>
+    <tabs>Release__c</tabs>
+    <tabs>Hiring_Manager__c</tabs>
+    <tabs>DemoCompanyYTD__c</tabs>
+    <tabs>Employee_Info__c</tabs>
+    <tabs>Student__c</tabs>
+    <tabs>Application__c</tabs>
+    <tabs>Applicant__c</tabs>
+    <tabs>Order1__c</tabs>
+    <tabs>Test__c</tabs>
+    <tabs>PostOffice__c</tabs>
+    <tabs>Customer__c</tabs>
+    <tabs>Transaction__c</tabs>
+    <tabs>Custom_Product__c</tabs>
+    <tabs>Custom_User__c</tabs>
+    <tabs>Policy__c</tabs>
+    <tabs>Policy_Assignment__c</tabs>
+    <tabs>Policy_Version__c</tabs>
+    <tabs>MD_Parent__c</tabs>
+    <tabs>MD_Child__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Project_Management_Application_UtilityBar</utilityBar>
+</CustomApplication>

@@ -1,0 +1,26 @@
+<template>
+    <!-- <input type="text" onkeyup={changehandler}/>
+    <div>{fullname} has a designation {title}</div> -->
+    <lightning-card  title="Two way Data Binding">
+        <div class="slds-m-around_small">
+        <lightning-input type="text" label="Enter the designation" onkeyup={changehandler}></lightning-input>
+        <lightning-input type="text" label="Enter the name" onkeyup={namehandler}></lightning-input>
+        <div>{fullname} has a designation {title}</div>
+    </div>
+    </lightning-card>
+
+    <lightning-card  title="@Track Property">
+        <div class="slds-m-around_small">
+        <lightning-input type="text" label="Enter the city" onkeyup={cityhandler}></lightning-input>
+        <div>{address.city} is my new City at picode {pincode} in {country}</div>
+    </div>
+    </lightning-card>
+
+    <lightning-card  title="Getter Property">
+        <div class="slds-m-around_small">
+        <div>The first user is : {firstUser}</div>
+        <div>The multiplication of {num1} and {num2} is {multiplication}</div>
+    </div>
+    </lightning-card>
+
+</template>

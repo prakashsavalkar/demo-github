@@ -1,0 +1,43 @@
+<template>
+
+    <lightning-card title="View form for displaying data">
+        <lightning-record-view-form
+            object-api-name="Account"
+            record-id="0012w00001FiX1TAAV"
+            >
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_6-of-12">
+                  <lightning-output-field field-name="Name"></lightning-output-field>
+                  <lightning-output-field field-name="Rating"></lightning-output-field>
+                  <lightning-output-field field-name="Type"></lightning-output-field>
+                </div>
+                <div class="slds-col slds-size_6-of-12">
+                    <lightning-output-field field-name="AnnualRevenue"></lightning-output-field>
+                    <lightning-output-field field-name="Phone"></lightning-output-field>
+                    <lightning-output-field field-name="Industry"></lightning-output-field>
+                </div>
+              </div>
+        </lightning-record-view-form>
+    </lightning-card>
+    
+    <lightning-card title="LREF for displaying data">
+        <lightning-record-edit-form
+            object-api-name="Account"
+            record-id="0012w00001FiX1TAAV"
+            >
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col slds-size_6-of-12">
+                  <lightning-input-field field-name="Name"></lightning-input-field>
+                  <lightning-input-field field-name="Rating"></lightning-input-field>
+                  <lightning-input-field field-name="Type"></lightning-input-field>
+                </div>
+                <div class="slds-col slds-size_6-of-12">
+                    <lightning-input-field field-name="AnnualRevenue"></lightning-input-field>
+                    <lightning-input-field field-name="Phone"></lightning-input-field>
+                    <lightning-input-field field-name="Industry"></lightning-input-field>
+                </div>
+              </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+
+</template>

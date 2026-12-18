@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Parent Component">
+        <div class="slds-m-around_medium">
+            Value From Child :  {msg}
+            <c-a-child-comp onmycustomevent={handleCustomEvent}></c-a-child-comp>
+        </div>
+        
+        <h1 class="slds-m-around_medium">Hi from Parent Component.</h1>
+        <h1 class="slds-var-m-around_medium">My Name is {name}</h1>
+        <lightning-input class="slds-m-around_medium" value='' label="Enter the record Id"  type='text' placeholder="Type here..." onkeyup={handleRecordsId}></lightning-input>
+        <lightning-button variant="brand" label="Submit" title="Primary action" onclick={handleClick} class="slds-m-left_x-small"></lightning-button>
+        
+    </lightning-card>
+    <c-a-child-comp username = {name}></c-a-child-comp>
+    <!-- <c-a-child-apex-data accounts = {accounts}></c-a-child-apex-data> -->
+    <c-a-child-comp accounts = {accounts}></c-a-child-comp>
+    
+</template>

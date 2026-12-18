@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Lightning Record View Form">
+        <lightning-record-view-form object-api-name = {objectApiName} record-id = {recordId}>
+            <lightning-output-field field-name = {nameField}></lightning-output-field>
+            <lightning-output-field field-name = {stageField}></lightning-output-field>
+            <lightning-output-field field-name = {closedateField}></lightning-output-field>
+        </lightning-record-view-form>
+    </lightning-card>
+
+    <lightning-card title="Lightning Record Edit Form Demo">
+        <lightning-record-edit-form object-api-name={objectApiName} record-id={recordId} layout-type="Compact" onsuccess={handleSuccess}>
+            <lightning-input-field field-name={nameField}></lightning-input-field>
+            <lightning-input-field field-name={stageField}></lightning-input-field>
+            <lightning-input-field field-name={closedateField}></lightning-input-field>
+            <lightning-button type="submit" label="Save"></lightning-button>
+        </lightning-record-edit-form>
+    </lightning-card>
+</template>

@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Conditional Rendering">
+        <div class ="slds-var-m-around_medium"></div> 
+        <div class="slds-m-around_small">
+            <lightning-button variant="brand" 
+                label="Show Data" 
+                title="Primary action" 
+                onclick={handleClick} 
+                class="slds-m-left_x-small">
+            </lightning-button>
+            <template if:true={isVisible}>
+                <div>Welcome to the LWC..!</div>
+            </template>
+            <template if:false={isVisible}>
+                <div>You can't see the data, please click show data.</div>
+            </template>
+            <lightning-input type="text" label="Type hello to see the data" onkeyup={displayData}></lightning-input>
+            <template if:true={mymethod}>
+                <div>You have coorectly entered the data..!</div>
+            </template>
+    </div>
+    </lightning-card>
+</template>

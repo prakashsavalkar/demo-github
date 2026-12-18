@@ -1,0 +1,19 @@
+<aura:component implements="flexipage:availableForAllPageTypes">
+    <aura:attribute name="message" type="String"/>
+    <lightning:card title="Aura to LWC Communication">
+        <!-- <div class="slds-p-around_medium">
+            <c:lwcAuraCommunication></c:lwcAuraCommunication>
+        </div>
+
+        <div class="slds-p-around_medium">
+            <c:lwcAuraCommunication title="Hello message from Aura Component"></c:lwcAuraCommunication>
+        </div> -->
+
+        <div class="slds-p-around_medium">
+            <div>{!v.message}</div>
+        </div>
+        <div class="slds-p-around_medium">
+            <c:lwcAuraCommunication onsendmsg="{!c.handleMsg}" title="Hello message from Aura Component"></c:lwcAuraCommunication>
+        </div>
+    </lightning:card>
+</aura:component>

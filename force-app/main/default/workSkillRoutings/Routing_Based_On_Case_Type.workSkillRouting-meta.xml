@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkSkillRouting xmlns="http://soap.sforce.com/2006/04/metadata">
+    <isActive>true</isActive>
+    <masterLabel>Routing Based On Case Type</masterLabel>
+    <relatedEntity>Case</relatedEntity>
+    <workSkillRoutingAttributes>
+        <field>Case.Type</field>
+        <isAdditionalSkill>false</isAdditionalSkill>
+        <skill>Product_Specification</skill>
+        <skillLevel>10</skillLevel>
+        <value>Product Specification</value>
+    </workSkillRoutingAttributes>
+    <workSkillRoutingAttributes>
+        <field>Case.Type</field>
+        <isAdditionalSkill>false</isAdditionalSkill>
+        <skill>Structural</skill>
+        <skillLevel>10</skillLevel>
+        <value>Structural</value>
+    </workSkillRoutingAttributes>
+    <workSkillRoutingAttributes>
+        <field>Case.Type</field>
+        <isAdditionalSkill>false</isAdditionalSkill>
+        <skill>Shipping</skill>
+        <skillLevel>10</skillLevel>
+        <value>Shipping</value>
+    </workSkillRoutingAttributes>
+    <workSkillRoutingAttributes>
+        <field>Case.Type</field>
+        <isAdditionalSkill>false</isAdditionalSkill>
+        <skill>Warranty</skill>
+        <skillLevel>10</skillLevel>
+        <value>Warranty</value>
+    </workSkillRoutingAttributes>
+</WorkSkillRouting>

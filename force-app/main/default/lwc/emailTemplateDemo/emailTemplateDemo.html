@@ -1,0 +1,17 @@
+<template>
+    <lightning-card>
+        <div class="slds-p-around_medium lgc-bg">
+                <lightning-input type="text" variant="standard" name="Template Name" label="Template Name" onchange={handleTemplateName}></lightning-input>
+                <lightning-input type="text" variant="standard" name="Subject" label="Subject" onchange={handleSubject}></lightning-input>
+                <label>Email Body</label>    
+                    <lightning-input-rich-text
+                        value={myVal}
+                        onchange={handleChange}>
+                    </lightning-input-rich-text>
+                <div class="slds-var-p-around_medium">
+                    <h3>Quill Editor Box</h3>
+                    <div class="editor" style="height: 250px; background: white;" lwc:dom="manual"></div>
+                </div>
+        </div>
+    </lightning-card>
+</template>

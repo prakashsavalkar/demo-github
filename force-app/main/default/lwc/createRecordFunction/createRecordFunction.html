@@ -1,0 +1,11 @@
+<template>
+    <div class="slds-p-around_medium">
+        <form class="createForm">
+                <lightning-input label="First Name" name="FirstName" onchange={changeHandler} class="slds-m-bottom-x-small"></lightning-input>
+                <lightning-input label="Last Name" name="LastName" onchange={changeHandler} class="slds-m-bottom-x-small"></lightning-input>
+                <lightning-input label="Title" name="Title" onchange={changeHandler} class="slds-m-bottom-x-small"></lightning-input>
+                <lightning-input label="Phone" name="Phone" onchange={changeHandler} class="slds-m-bottom-x-small"></lightning-input>
+                <lightning-button label="Create Contact" variant="brand" onclick={createContact}></lightning-button>
+        </form>
+    </div>
+</template>

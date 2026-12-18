@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Account Creation email to Customer</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>DemoTemplate</name>
+    <style>none</style>
+    <subject>Account Created Successfully..!</subject>
+    <textOnly>Hello {!Account.Name},  Your Account has been successfully created in Salesforce. Below are the details for same. Account Name : {!Account.Name} Annual revenue : {!Account.AnnualRevenue}  Thanks &amp; Regards, Prakash Industries.</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

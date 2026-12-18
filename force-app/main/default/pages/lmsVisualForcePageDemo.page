@@ -1,0 +1,48 @@
+<apex:page lightningStylesheets="true">
+    <apex:slds />
+        <div class="slds-scope">
+            <div class="slds-p-around_small">
+                <label>Enter Publish Message</label>
+                <input type="text" class="slds-input" id="messageField"/>
+                <div class="slds-p-top_small slds-p-bottom_small">
+                    <button class="slds-button slds-button_neutral" onclick="publishHandler()">Publish</button>
+                    <button class="slds-button slds-button_neutral" onclick="subscriberHandler()">Subscribe</button>
+                    <button class="slds-button slds-button_neutral" onclick="unsubscriberHandler()">Unsubscribe</button>
+                </div>
+
+                <p>Message Recieved</p>
+                <div id="recievedMessage"></div>
+            </div>
+        </div>
+        <script>
+            let SAMPLEMC ="{!$MessageChannel.SampleMessageChannel__c}" //get message channel refrence by using $MessageChannel global variable
+            let subscriptionToMC
+            function publishHandler(){
+                let data = document.getElementById("messageField").value  //fetch input field data into "data"
+                //construct the message to pass as parmaeter to publish method
+                const message={
+                    lmsData:{
+                        value:data
+                    }
+                }
+                sforce.one.publish(SAMPLEMC, message)
+            }
+            
+            function subscriberHandler(){
+                if(!subscriptionToMC){
+                    subscriptionToMC = sforce.one.subscribe(SAMPLEMC, msgHandler, { scope: "APPLICATION" }) //msgHandler is callback function
+                }
+            }
+
+            function unsubscriberHandler(){
+                if(subscriptionToMC){
+                    sforce.one.unsubscribe(subscriptionToMC)  //subsciption reference is passed here to unsubscibe & set to null
+                subscriptionToMC = null
+                }
+            }
+            function msgHandler(message){
+                let recievedMessage = document.getElementById("recievedMessage")       //subscibed msg will be stored in "recievedMessage"
+                recievedMessage.innerHTML = message && message.lmsData ? message.lmsData.value:"No Data Sent" //here we are rendering the subscribed message
+            }
+        </script>
+</apex:page>

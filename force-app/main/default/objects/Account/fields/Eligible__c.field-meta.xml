@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eligible__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>This will mark the account as eligible true whenever the opportunity amount &gt; 0.</inlineHelpText>
+    <label>Eligible</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>
