@@ -1,5 +1,5 @@
 public with sharing class GitPracticeService {
     public static String getGreeting() {
-        return 'Hello from Branch A!';
+        return 'Hello from Branch B!';
     }
 }
